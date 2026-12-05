@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bbGoogleSync</title>
+<style>
+  :root { --zemin: #ffffff; --yazi: #1d2330; --soluk: #5b6475; --vurgu: #0b6e6e; --cizgi: #dfe3ea; }
+  @media (prefers-color-scheme: dark) { :root { --zemin: #14181f; --yazi: #e6e9ef; --soluk: #9aa3b2; --vurgu: #4fc3c3; --cizgi: #2a313c; } }
+  body { margin: 0; background: var(--zemin); color: var(--yazi); font: 16px/1.6 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { margin: 0 0 4px; font-size: 2rem; }
+  .alt { color: var(--soluk); margin: 0 0 32px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; color: var(--vurgu); }
+  a { color: var(--vurgu); }
+  ul { padding-left: 20px; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--cizgi); color: var(--soluk); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>bbGoogleSync</h1>
+  <p class="alt">bbYazılım — Windows için Google Drive bağlantısı ve yedekleme aracı</p>
+
+  <h2>Ne yapar</h2>
+  <ul>
+    <li>Google hesabını, programın çalıştığı bilgisayarda tarayıcı açmadan bağlar: program bir kod gösterir, kod telefondan
+      <code>google.com/device</code> adresine girilir.</li>
+    <li>Dosya ve klasörleri Google Drive'a yükler, Drive'dan indirir.</li>
+    <li>Seçilen klasörleri düzenli olarak Drive'a yedekler (yalnız yeni ve değişen dosyalar); isteğe bağlı olarak dosyaları
+      yüklemeden önce AES-256-GCM ile şifreler.</li>
+  </ul>
+
+  <h2>Google verilerine erişim</h2>
+  <p>bbGoogleSync yalnız <code>drive.file</code> iznini kullanır: <strong>yalnız kendi oluşturduğu / yüklediği dosyalara</strong>
+    erişebilir; Drive'ınızdaki diğer dosyaları göremez. Bağlanan hesabın e-posta adresi yalnız programda "bağlı hesap" olarak
+    gösterilmek için okunur.</p>
+
+  <p><a href="gizlilik.html">Gizlilik politikası</a></p>
+
+  <footer>© bbYazılım · <a href="gizlilik.html">Gizlilik</a></footer>
+</main>
+</body>
+</html>
